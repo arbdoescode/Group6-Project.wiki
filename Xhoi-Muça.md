@@ -1,2 +1,5 @@
-Week 1:
-Week 2:
+# Week 1:
+On the first week me and the others discussed about project ideas and choose the best one. I was given the role of the frontend developer which I will work it with reactJS and the web designer which I will work it with figma.
+
+# Week 2:
+On the second week I designed some ideas on how the website will look and after showing it to the others we agreed to continue on that design.
