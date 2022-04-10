@@ -1,0 +1,6 @@
+* During the first week I created a WhatsApp group with all the members of the team in order to provide a medium of communication for the group.
+* During the brainstorming process of the ideas for choosing the software application that we will be developing, I proposed the idea for a "University Course Selection" application, that would automize and simplify the procedure for Epoka University, by removing the need for advisor approvals.
+* Actively listened and asked questions about the other ideas that were shared among the team members.
+* I moderated the meeting and completed the meeting report for the first week.
+* I created a GitHub account and joined the Group6 Project repository.
+* Actively listened and asked questions about the other ideas that were shared among the team members.
