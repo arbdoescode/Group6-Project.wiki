@@ -4,9 +4,14 @@ Presented the idea of the project which was **Web API for a Postal firm**, decid
 ## Technology we decided to use
 As a team we agreed to use **ReactJS** for frontend, **C#** for backend and set up our database with **Azure** or **SQLite**
 
+***
+
 # Week 2
 ## Work seperation
 As the team leader I split the tasks for this project. Xhoi Muca and Vanesa Myftari will be in charge of the frontend, me and Romeisa Aliu will be in charge of the backend, and Pellumb Sina will keep records of all our meeting and report every week our team progress, the 6th guy was not present in any of the meetings our classes. 
+
+***
+
 # Week 3
 ## Database setup
 I decided to create the database with Azure, cause it was free for students and I will be able to monitor all my teams work, instead of exporting and importing sql files in local databses
