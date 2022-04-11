@@ -18,7 +18,7 @@ I decided to create the database with Azure, cause it was free for students and 
 ## Creation of backend architecture
 Backend will be developed with C# ASP.NET: which wil consist of 3 components
 ### Api(ASP.NET Core app)
-In here will be created all the functions of the backend.> 
+In here will be created all the functions of the backend.
 * Models:Request and Respones classes
 * Controllers: Login Controller and Pod Controller that will be catch the call from frontend
 * Service:Pod class that will hold all the functions
