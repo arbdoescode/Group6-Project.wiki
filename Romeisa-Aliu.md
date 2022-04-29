@@ -7,7 +7,7 @@
 
 * Our team disscussed for the functional and non functional requirments for the web application that we are going to develop.
 
-**# Week 2**
+# **# Week 2**
 * In this week we decided the topic of the project 👍 Postal management System.
 
 * I was assigned to be a back-end developer in this project.
@@ -16,7 +16,7 @@
 
 * Participated in the meeting and listen carefully our discussion.
 
-**# ******Week 1********
+# **# ******Week 1********
 * Created a new GitHub account. We also created a WhatsApp group to talk for our group project.
 
 * I discussed to develop a management system about restaurants and also about to develop a game.
