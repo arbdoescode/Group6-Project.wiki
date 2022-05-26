@@ -7,7 +7,19 @@ As a team we agreed to use **ReactJS** for frontend, **C#** for backend and set 
 ***
 
 # Week 2
-## Work seperation
+## Work separation
 As the team leader I split the tasks for this project. Xhoi Muca and Vanesa Myftari will be in charge of the frontend, me and Romeisa Aliu will be in charge of the backend, and Pellumb Sina will keep records of all our meeting and report every week our team progress, the 6th guy was not present in any of the meetings our classes. 
+
+***
+# Week 3
+## Introduction to the backend technology
+Since I chose the language we would use for our backend , I explained how we would work to Romeisa cause she will be working with me. I told her what  integrated development environment to use and how to set it up. Then I how to get or post api requests with postman and told her to test it on the Login controller I had developed. 
+
+***
+# Week 4
+## Sketching before creating the diagrams
+On this week I made some sketches on how the page will be represented so Xhoi could make some designs afterward and have an understanding how to build the frontend. Then made more diagrams on my notebook about the backend and security architecture.
+## Security 
+For the security part I will be using Token validation for all the users on the page. after every call the username and token with the time of the request will go in the middlewear where it will be validated. 
 
 ***
