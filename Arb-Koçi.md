@@ -23,3 +23,8 @@ On this week I made some sketches on how the page will be represented so Xhoi co
 For the security part I will be using Token validation for all the users on the page. after every call the username and token with the time of the request will go in the middlewear where it will be validated. 
 
 ***
+# Week 5
+## Starting with diagrams
+On these week I worked on `Use Case Diagram`
+
+***
