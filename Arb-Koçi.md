@@ -25,6 +25,6 @@ For the security part I will be using Token validation for all the users on the 
 ***
 # Week 5
 ## Starting with diagrams
-On these week I worked on `Use Case Diagram`
+On these week I worked on `Use Case Diagram` ,`Activity Diagram`, `ERD` and `Relation Schema` 
 
 ***
