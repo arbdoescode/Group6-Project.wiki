@@ -28,3 +28,10 @@ For the security part I will be using Token validation for all the users on the 
 On these week I worked on `Use Case Diagram` , `Activity Diagram` , `ERD` and `Relation Schema` 
 
 ***
+# Week 6
+## Development of database
+Since I can't use my clients database for confidential reasons, I had to make a clone of all the tables and views that I will be using for this project. The database is set up with Azure and in this week I added the tables of users, terminals, pod orders and agencies.
+## Setting up the function controllers
+Login Controller was developed in the 4th week and now I had to set up a controller for the function we will be fetching from React. Made services for functions of api and connected database with the backend.
+
+***
