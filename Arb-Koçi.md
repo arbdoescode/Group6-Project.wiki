@@ -35,3 +35,13 @@ Since I can't use my clients database for confidential reasons, I had to make a 
 Login Controller was developed in the 4th week and now I had to set up a controller for the function we will be fetching from React. Made services for functions of api and connected database with the backend.
 
 ***
+# Week 7
+## Suggesting and sketching ideas for design
+Worked with Xhoi to create designs of how will menus will look like. Created sketches of menus separately and told Xhoi to create designs of them in figma to see who fits better for our website 
+
+***
+# Week 8
+## Create Workplan for group members
+My idea of working as a team is by pairing 1 member of backend with 1 member of frontend to work on use user type dashboard. I paired Romeisa and Vanesa to work together on Courier Dashboard, and me with Xhoi will work on Agent Dashboard and Admin Dashboard since we are only 4 productive team members. 
+
+***
