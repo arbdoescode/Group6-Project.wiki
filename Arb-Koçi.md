@@ -45,3 +45,10 @@ Worked with Xhoi to create designs of how will menus will look like. Created ske
 My idea of working as a team is by pairing 1 member of backend with 1 member of frontend to work on use user type dashboard. I paired Romeisa and Vanesa to work together on Courier Dashboard, and me with Xhoi will work on Agent Dashboard and Admin Dashboard since we are only 4 productive team members. 
 
 ***
+# Week 9
+## Teaching and working in progress
+Since the technology we will be using is new to the girls that are working with the Courier Dashboard, I explained and taught them how to create controllers, components how to fetch and capture POST Methods and how to set up the project.
+## Finishing the first menu from Agent dashboard
+After Xhoi finished the design and created all the fetch calls for "Grumbullime" menu, which is the hardest I finished the backend of it which consisted of validating each field not to be blank or null, validation of price if it was right and creation of order if everything was right in the end.
+
+***
