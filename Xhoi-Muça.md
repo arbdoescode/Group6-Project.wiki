@@ -17,5 +17,14 @@ On the week 5 I discussed with Vanesa about the frontend part of the coding. We 
 On the week 6 I worked on the code and tried to do the connection with the backend with the help of the leader.
 
 # Week 7
-On the week 7 I had some more coding to do and tried to apply the design on login form first then I made the website responsive for all the devices.
+On the week 7 I had some more coding to do and tried to apply the design on login form first then I made the website responsive for all the devices.On this week the leader approved all my designs as well.
+
+# Week 8
+On the week 8 I checked the frontend code with the leader trying to see if there is any bugs in the code and made some more test if the frontend and backend connection was good.
+
+# Week 9
+On the week 9 the leader approved all the frontend code and the coding  was all finished for the time we had for this project.
+
+# Week 10
+On the week 10 we meet to discuss for the project presentation adding the last touches on the project and answering some questions to get ready for the final presentation.
 
