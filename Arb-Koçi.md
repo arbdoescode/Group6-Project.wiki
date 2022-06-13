@@ -52,3 +52,9 @@ Since the technology we will be using is new to the girls that are working with 
 After Xhoi finished the design and created all the fetch calls for "Grumbullime" menu, which is the hardest I finished the backend of it which consisted of validating each field not to be blank or null, validation of price if it was right and creation of order if everything was right in the end.
 
 ***
+# Week 10
+## Backend final touches
+Finished all the controllers needed for the Agent and Admin menus. Made sure every menu worked with postman and interacted with the fetches for the frontend. Added the controllers in the middleware so they would be checked by the security algorithm I added in the beginning of the project.
+## Final preparations before the presentation
+As the last gathering with the team, I prepared the information needed to finish the book we will be delivering in the end, and burned the coding part in a cd that will be added in the end of the book.
+***
