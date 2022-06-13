@@ -1,1 +1,0 @@
-On the week 3 I worked more on figma to design all the pages that we will use. After discussions withe the leader we choose the original logo of the Albanian Courier and then I design some different login forms
