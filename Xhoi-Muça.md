@@ -6,3 +6,16 @@ On the second week I designed some ideas on how the website will look and after 
 
 # Week 3:
 On the week 3 I worked more on figma to design all the pages that we will use. After discussions withe the leader we choose the original logo of the Albanian Courier and then I design some different login forms
+
+# Week 4 
+On the week 4 I finished all the design and later on pushed them on github.
+
+# Week 5
+On the week 5 I discussed with Vanesa about the frontend part of the coding. We decided to use bootstrap as a library and divided our works on how to work.
+
+# Week 6
+On the week 6 I worked on the code and tried to do the connection with the backend with the help of the leader.
+
+# Week 7
+On the week 7 I had some more coding to do and tried to apply the design on login form first then I made the website responsive for all the devices.
+
