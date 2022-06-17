@@ -1,29 +1,29 @@
 # **# Week 10**
-* In the tenth week we decided to make the final coding for the project of the Software.
+* In the tenth week we discussed about the documentations and also made a demo representation.
 
-* I rechecked my code of the courier dashboard.
+* After we discussed We decided to make more Diagrams.
 
-* I started to upload them on the GitHub in the Sketch Designs folder. 
+* I started to create and update some of the diagrams & to upload the new Diagrams on the GitHub.
 
-* We listen carefully each other discussion for the steps that we are going to make to develop the Application.
+* We decided to make the set up on our laptop to see the final software product. 
 
 # **# Week 9**
-* In the sixth week we started working with the diagrams of the implementation that we are going to make for the software.
+* In the ninth week we talked about the final requirements that we are going to include in Final BOOK Documentation.
 
-* I redesigned the sketches that we have made during the meeting.
+* I continued working with the backend code of the Courier user role.
 
-* I started to upload them on the GitHub in the Sketch Designs folder. 
+* I started to upload the C# Code on the GitHub in the Code Solution folder. 
 
-* We listen carefully each other discussion for the steps that we are going to make to develop the Application.
+* We listen carefully each other for the final requirements discussion. We also talked how to improve our diagrams.
 
 # **# Week 8**
-* In the sixth week we started working with the diagrams of the implementation that we are going to make for the software.
+* In the eight week I started working with the diagrams of the software that we are going to develop.
 
-* I redesigned the sketches that we have made during the meeting.
+* I was assigned to make Sequence, Component, Object, State and Collaboration Diagrams.
 
-* I started to upload them on the GitHub in the Sketch Designs folder. 
+* I started to upload Diagrams on the GitHub in the Diagram folder. 
 
-* We listen carefully each other discussion for the steps that we are going to make to develop the Application.
+* During the meeting we listen carefully our leader which oriented us on developing code by talking about Controllers, POST methods and Components.
 
 # **# Week 7**
 * In the seventh week we started with a plan to develop the software. After the discussion we decided to work in pairs: one from the backend and one from the frontend.
