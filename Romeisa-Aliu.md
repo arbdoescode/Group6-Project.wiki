@@ -1,3 +1,57 @@
+# **# Week 10**
+* In the tenth week we decided to make the final coding for the project of the Software.
+
+* I rechecked my code of the courier dashboard.
+
+* I started to upload them on the GitHub in the Sketch Designs folder. 
+
+* We listen carefully each other discussion for the steps that we are going to make to develop the Application.
+
+# **# Week 9**
+* In the sixth week we started working with the diagrams of the implementation that we are going to make for the software.
+
+* I redesigned the sketches that we have made during the meeting.
+
+* I started to upload them on the GitHub in the Sketch Designs folder. 
+
+* We listen carefully each other discussion for the steps that we are going to make to develop the Application.
+
+# **# Week 8**
+* In the sixth week we started working with the diagrams of the implementation that we are going to make for the software.
+
+* I redesigned the sketches that we have made during the meeting.
+
+* I started to upload them on the GitHub in the Sketch Designs folder. 
+
+* We listen carefully each other discussion for the steps that we are going to make to develop the Application.
+
+# **# Week 7**
+* In the sixth week we started working with the diagrams of the implementation that we are going to make for the software.
+
+* I redesigned the sketches that we have made during the meeting.
+
+* I started to upload them on the GitHub in the Sketch Designs folder. 
+
+* We listen carefully each other discussion for the steps that we are going to make to develop the Application
+
+# **# Week 6**
+* In the sixth week we started working with the diagrams of the implementation that we are going to make for the software.
+
+* I redesigned the sketches that we have made during the meeting.
+
+* I started to upload them on the GitHub in the Sketch Designs folder. 
+
+* We listen carefully each other discussion for the steps that we are going to make to develop the Application.
+
+# **# Week 5**
+* In the fifth week we decided to talk about diagrams of the implementation that we are going to make for the software.
+
+* I was assigned to create the diagrams of Collaboration, Component, Object, Sequence State   Diagram.
+
+* I started to make and after I finished them all I put them on the GitHub in the Diagrams folder. 
+
+* We listen carefully each other discussion and with Arbi we talked for the Diagrams that backend team should create.
+
 # **# Week 4**
 * In the fourth week we started working with the designs of the implementation that we are going to make for the software.
 
