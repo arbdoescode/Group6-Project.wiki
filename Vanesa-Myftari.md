@@ -1,3 +1,27 @@
+# Week 10
+* 
+
+# Week 9
+* 
+
+# Week 8
+* 
+
+# Week 7
+* 
+
+# Week 6
+* 
+
+# Week 5
+* 
+
+# Week 4
+* 
+
+# Week 3
+* 
+
 # Week 2
 * During this week, I moderated the second team meeting.
 * Participated in discussions about the details of the software that we are going to develop.
