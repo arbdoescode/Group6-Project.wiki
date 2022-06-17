@@ -5,10 +5,14 @@
 * 
 
 # Week 8
-* 
+* During this week I started to work on the frontend code implementation.
+* In order to do this successfully, Arbi helped me to set up the project and simply explained the logic behind the components that I need to implement.
+* I was assigned to cooperate with Romeisa in order to connect the frontend and the backend of the Courier user role dashboard.
+* I implemented the courier menu "Hapje Cante" with a basic bootstrap design as the group leader had required from the workplan document. 
 
 # Week 7
-* 
+* During this week, I was introduced to the workplan provided by the group leader.
+* Not much progress was done in terms of task completion during this week since it is the week of the midterm exams.
 
 # Week 6
 * During this week, I participated in discussions related to the database implementation of our software.
