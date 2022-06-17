@@ -26,30 +26,26 @@
 * We listen carefully each other discussion for the steps that we are going to make to develop the Application.
 
 # **# Week 7**
-* In the sixth week we started working with the diagrams of the implementation that we are going to make for the software.
+* In the seventh week we started with a plan to develop the software. After the discussion we decided to work in pairs: one from the backend and one from the frontend.
 
-* I redesigned the sketches that we have made during the meeting.
+* I was assigned to work with Vanesa to develop the Courier Dashboard.
 
-* I started to upload them on the GitHub in the Sketch Designs folder. 
+* I started to develop the controllers of the Courier Actor in our System. 
 
-* We listen carefully each other discussion for the steps that we are going to make to develop the Application
+* We carefully discussed with each other and make a plan of three weeks to finish the code.
 
 # **# Week 6**
-* In the sixth week we started working with the diagrams of the implementation that we are going to make for the software.
+* In the sixth week we started working with the database of the software product that we are going to develop.
 
-* I redesigned the sketches that we have made during the meeting.
+* I started to upload the sketches on the GitHub in the Sketch Designs folder. 
 
-* I started to upload them on the GitHub in the Sketch Designs folder. 
-
-* We listen carefully each other discussion for the steps that we are going to make to develop the Application.
+* We listen carefully each other and we updated more with the database entities and attributes.
 
 
 # **# Week 5**
 * In the fifth week we started working with the designs of the implementation that we are going to make for the software.
 
 * I redesigned the sketches that we have made during the meeting.
-
-* I started to upload them on the GitHub in the Sketch Designs folder. 
 
 * We listen carefully each other discussion for the steps that we are going to make to develop the Application.
 
