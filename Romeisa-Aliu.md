@@ -52,8 +52,8 @@
 
 * We listen carefully each other discussion and with Arbi we talked for the Diagrams that backend team should create.
 
-# **# Week 4**
-* In the fourth week we started working with the designs of the implementation that we are going to make for the software.
+# **# Week 5**
+* In the fifth week we started working with the designs of the implementation that we are going to make for the software.
 
 * I redesigned the sketches that we have made during the meeting.
 
