@@ -1,8 +1,21 @@
 # Week 10
-* 
+* During this week I took part in the demo presentation that we organized with the active members of the group.
+* I finalized the meeting reports for our group.
+* I finalized the requirements specification document.
+* I uploaded the up-mentioned files in the Github Repository.
 
 # Week 9
-* 
+* During this week I fully completed my frontend development task.
+* I have utilized React and Bootstrap to create a simple UI with a sidebar.
+* I have used React libraries for displaying the grids.
+* I have used icons from font-awesome
+* I have used bootstrap to create the sections of the page and its buttons, where the "primary" one is used the most.
+* I had to implement three components: "Hapje Cante", "Dorezim", "Raporte"
+* I have used the POST methods to send request to the backend for the information that I need.
+* The response that I receive as a json file, take it as an array and convert it in a dropdown select.
+* I have fetched the information from the backend which is done with the help of Controller.
+* I have uploaded the files I have worked on on the Github repository.
+ 
 
 # Week 8
 * During this week I started to work on the frontend code implementation.
