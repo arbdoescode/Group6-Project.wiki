@@ -11,13 +11,21 @@
 * 
 
 # Week 6
-* 
+* During this week, I participated in discussions related to the database implementation of our software.
+* I became familiar and better understood the entities and the relationships between them from the explanation of the group leader.
+* I enhanced my skills on React framework since it a completely new technology for me and I was facing some difficulties at first.
+* The user scenarios that I have described at the requirements document were checked and approved by the group leader.
 
 # Week 5
-* 
+* During this week, I was assigned to work on Use Cases and User Scenarios.
+* In order to do this, I considered the Use case diagrams that were uploaded to Github by Arbi.
+* I made further research and updated the requirements document so that it fit exactly to the Albanian Courier specifications.
+* I started practicing with React tutorials.
 
 # Week 4
-* 
+* During this week I moderated the team's meeting.
+* I actively listened and participated with ideas on the process of presenting our project to the Albanian Courier Firm.
+* I started to read the documentation of React JS framework that I will need later on for the development of the frontend part.
 
 # Week 3
 * During this week, I moderated the third team meeting.
