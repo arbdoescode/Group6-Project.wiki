@@ -20,7 +20,10 @@
 * 
 
 # Week 3
-* 
+* During this week, I moderated the third team meeting.
+* I participated in the discussions about the requirements engineering process.
+* I worked on identifying and analyzing the functional requirements, the non-functional requirements and the project's purpose and context.
+* I generated the first draft of the requirements document and uploaded it on the GitHub Repository.
 
 # Week 2
 * During this week, I moderated the second team meeting.
